@@ -1,0 +1,9 @@
+# Captured 2026-12-14 on Ubuntu 24.04, Python 3.12 (case venv).
+# Command: python poc.py
+[1/3] starting command-mcp with the allowlist enabled
+tools: terminal
+[2/3] calling terminal with a compound command
+tool response: 1
+[3/3] checking the canary
+PASS: ';' bypassed the first-token allowlist; /tmp/d3-006-pzaa8l66/pwned.txt was created
+
